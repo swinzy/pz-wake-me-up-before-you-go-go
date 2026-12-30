@@ -1,0 +1,8 @@
+name=[Bugfix] Wake Me Up Before You Go-Go
+id=WakeMeUpBeforeYouGoGo
+description=Animals in a livestock zone no longer stay frozen and invisible after a server start. For multiplayer servers.
+author=Stephen Zhang
+poster=poster.png
+icon=icon.png
+modversion=0.1.0
+versionMin=42.23.0
