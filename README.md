@@ -9,6 +9,10 @@
   <img src="preview.png" alt="Wake Me Up Before You Go-Go" width="240">
 </p>
 
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3866887239"><img src="https://img.shields.io/badge/Steam_Workshop-Subscribe-2a475e?style=for-the-badge" alt="Steam Workshop: Subscribe"></a>
+</p>
+
 ## Your animals are no longer frozen and invisible after the server starts
 
 A mod for Project Zomboid (Build 42.23.0) multiplayer servers.
@@ -57,4 +61,6 @@ MIT, except for the pictures: see [LICENSE](LICENSE) and [LICENSE-ARTWORK.md](LI
 
 ---
 
+- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3866887239)
+- Workshop ID: `3866887239`
 - Mod ID: `WakeMeUpBeforeYouGoGo`

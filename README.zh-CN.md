@@ -9,6 +9,10 @@
   <img src="preview.png" alt="Wake Me Up Before You Go-Go" width="240">
 </p>
 
+<p align="center">
+  <a href="https://steamcommunity.com/sharedfiles/filedetails/?id=3866887239"><img src="https://img.shields.io/badge/Steam_%E5%88%9B%E6%84%8F%E5%B7%A5%E5%9D%8A-%E8%AE%A2%E9%98%85-2a475e?style=for-the-badge" alt="Steam 创意工坊：订阅"></a>
+</p>
+
 ## 服务器启动后，动物不再冻住和隐形
 
 Project Zomboid（Build 42.23.0）多人服务器模组。
@@ -48,4 +52,6 @@ MIT，图片除外：见 [LICENSE](LICENSE) 和 [LICENSE-ARTWORK.md](LICENSE-ART
 
 ---
 
+- [Steam 创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3866887239)
+- 创意工坊 ID：`3866887239`
 - 模组 ID：`WakeMeUpBeforeYouGoGo`
